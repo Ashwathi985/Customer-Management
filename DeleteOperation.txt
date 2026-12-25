@@ -1,0 +1,16 @@
+// DELETE
+case 4:
+    System.out.println("Enter Customer ID to delete:");
+    id = scan.nextInt();
+
+    service.delete(id);
+    break;
+
+// LOGOUT
+default:
+    System.out.println("Logging out. Thanks for using Userly!");
+    return;
+}
+} while (true);
+}
+}
